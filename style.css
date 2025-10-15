@@ -1,0 +1,201 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+}
+
+/* Overall Layout */
+.login-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left Branding Section */
+.branding {
+  flex: 1;
+  background: linear-gradient(150deg, #1a3c6e, #4f81f7);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.branding h1 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.branding p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.illustration {
+  font-size: 2.5rem;
+}
+
+/* Right Login Form Section */
+.login-form {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-card {
+  background: #ffffff;
+  width: 85%;
+  max-width: 420px;
+  padding: 40px 35px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.form-card:hover {
+  transform: translateY(-3px);
+}
+
+.form-card h2 {
+  color: #1a3c6e;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.subtext {
+  text-align: center;
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+/* Input Groups */
+.input-group {
+  margin-bottom: 18px;
+  position: relative;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #4f81f7;
+  box-shadow: 0 0 0 3px rgba(79, 129, 247, 0.2);
+}
+
+.error-message {
+  font-size: 0.8rem;
+  color: red;
+  display: none;
+  margin-top: 4px;
+}
+
+/* Password Toggle */
+.password-wrapper {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+/* Options */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.options a {
+  color: #4f81f7;
+  text-decoration: none;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4f81f7;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #1a3c6e;
+}
+
+/* Signup Text */
+.signup-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.signup-text a {
+  color: #4f81f7;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Login Success Message */
+.login-message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1rem;
+  color: green;
+  display: none; /* hidden by default */
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .login-wrapper {
+    flex-direction: column;
+  }
+
+  .branding, .login-form {
+    flex: none;
+    width: 100%;
+    text-align: center;
+  }
+
+  .form-card {
+    margin: 20px;
+  }
+}
